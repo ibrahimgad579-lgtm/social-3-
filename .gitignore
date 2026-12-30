@@ -1,0 +1,15 @@
+
+node_modules/
+uploads/
+.env
+.env.*
+!.env.example
+
+config/*
+!config/config.service.js
+dist/
+
+
+
+
+
